@@ -1,0 +1,932 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <meta>
+      <task>
+        <id>0</id>
+        <name>synthetic-spina-bifida-demo</name>
+        <size>104</size>
+        <mode>annotation</mode>
+        <labels>
+          <label>
+            <name>None</name>
+            <attributes>
+              <attribute>
+                <name>head_tag</name>
+                <values>head
+no_head</values>
+              </attribute>
+              <attribute>
+                <name>plane_tag</name>
+                <values>axial
+sagittal</values>
+              </attribute>
+              <attribute>
+                <name>quality_tag</name>
+                <values>bad
+good</values>
+              </attribute>
+              <attribute>
+                <name>pathology_tag</name>
+                <values>norm
+pathology</values>
+              </attribute>
+            </attributes>
+          </label>
+          <label>
+            <name>head</name>
+            <attributes />
+          </label>
+        </labels>
+      </task>
+    </meta>
+  </meta>
+  <image id="0" name="synthetic_0000.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="1" name="synthetic_0001.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="2" name="synthetic_0002.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="3" name="synthetic_0003.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="4" name="synthetic_0004.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="5" name="synthetic_0005.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="6" name="synthetic_0006.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="7" name="synthetic_0007.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="8" name="synthetic_0008.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="9" name="synthetic_0009.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="10" name="synthetic_0010.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="11" name="synthetic_0011.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="12" name="synthetic_0012.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="13" name="synthetic_0013.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="14" name="synthetic_0014.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="15" name="synthetic_0015.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="16" name="synthetic_0016.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="17" name="synthetic_0017.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="18" name="synthetic_0018.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="19" name="synthetic_0019.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="20" name="synthetic_0020.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="21" name="synthetic_0021.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="22" name="synthetic_0022.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="23" name="synthetic_0023.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="24" name="synthetic_0024.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="25" name="synthetic_0025.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="26" name="synthetic_0026.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="27" name="synthetic_0027.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="28" name="synthetic_0028.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="29" name="synthetic_0029.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="30" name="synthetic_0030.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="31" name="synthetic_0031.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="32" name="synthetic_0032.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="33" name="synthetic_0033.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="34" name="synthetic_0034.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="35" name="synthetic_0035.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="36" name="synthetic_0036.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="37" name="synthetic_0037.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="38" name="synthetic_0038.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="39" name="synthetic_0039.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="40" name="synthetic_0040.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="41" name="synthetic_0041.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="42" name="synthetic_0042.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="43" name="synthetic_0043.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="44" name="synthetic_0044.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="45" name="synthetic_0045.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="46" name="synthetic_0046.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="47" name="synthetic_0047.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="48" name="synthetic_0048.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="49" name="synthetic_0049.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="50" name="synthetic_0050.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="51" name="synthetic_0051.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="52" name="synthetic_0052.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="53" name="synthetic_0053.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="54" name="synthetic_0054.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="55" name="synthetic_0055.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="56" name="synthetic_0056.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="57" name="synthetic_0057.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="58" name="synthetic_0058.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="59" name="synthetic_0059.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="60" name="synthetic_0060.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="61" name="synthetic_0061.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="62" name="synthetic_0062.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="63" name="synthetic_0063.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="64" name="synthetic_0064.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="65" name="synthetic_0065.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="66" name="synthetic_0066.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="67" name="synthetic_0067.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="68" name="synthetic_0068.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="69" name="synthetic_0069.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="70" name="synthetic_0070.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="71" name="synthetic_0071.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="72" name="synthetic_0072.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="73" name="synthetic_0073.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="74" name="synthetic_0074.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="75" name="synthetic_0075.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="76" name="synthetic_0076.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="77" name="synthetic_0077.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="78" name="synthetic_0078.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="79" name="synthetic_0079.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="80" name="synthetic_0080.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="81" name="synthetic_0081.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="82" name="synthetic_0082.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="83" name="synthetic_0083.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="84" name="synthetic_0084.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="85" name="synthetic_0085.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="86" name="synthetic_0086.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="87" name="synthetic_0087.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="88" name="synthetic_0088.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="89" name="synthetic_0089.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="90" name="synthetic_0090.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="91" name="synthetic_0091.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="92" name="synthetic_0092.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="93" name="synthetic_0093.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="94" name="synthetic_0094.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="95" name="synthetic_0095.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="96" name="synthetic_0096.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="97" name="synthetic_0097.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">pathology</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="98" name="synthetic_0098.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">axial</attribute>
+      <attribute name="quality_tag">bad</attribute>
+    </tag>
+    <box label="head" xtl="27" ytl="29" xbr="104" ybr="104" occluded="0" />
+  </image>
+  <image id="99" name="synthetic_0099.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">head</attribute>
+      <attribute name="plane_tag">sagittal</attribute>
+      <attribute name="quality_tag">good</attribute>
+      <attribute name="pathology_tag">norm</attribute>
+    </tag>
+    <box label="head" xtl="20" ytl="38" xbr="110" ybr="92" occluded="0" />
+  </image>
+  <image id="100" name="synthetic_0100.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">no_head</attribute>
+    </tag>
+  </image>
+  <image id="101" name="synthetic_0101.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">no_head</attribute>
+    </tag>
+  </image>
+  <image id="102" name="synthetic_0102.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">no_head</attribute>
+    </tag>
+  </image>
+  <image id="103" name="synthetic_0103.jpg" width="128" height="128">
+    <tag label="">
+      <attribute name="head_tag">no_head</attribute>
+    </tag>
+  </image>
+</annotations>

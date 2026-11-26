@@ -1,0 +1,46 @@
+# Общие настройки обучения пяти моделей из каталога train/.
+# Файл читается модулем config.py при запуске ячеек Jupyter.
+# Локальные настройки можно хранить в config.local.yaml (файл не попадает в Git).
+
+experiment:
+  # Возможные архитектуры четырёх классификаторов: densenet121, densenet201.
+  densenet: densenet201
+  # auto — использовать CUDA при наличии, иначе CPU; также cpu или cuda.
+  device: auto
+  # true — короткий запуск на example_data/ для проверки прохождения данных.
+  demo: false
+
+paths:
+  # Пути относительны train/; изображения и XML — относительны data_dir.
+  data_dir: data
+  demo_data_dir: example_data
+  images_dir: images
+  labels_xml: labels.xml
+  output_dir: outputs
+
+classification:
+  # Общие настройки четырёх классификаторов качества и патологии.
+  max_epochs: 200
+  batch_size: 128
+  num_workers: 8
+  test_num_workers: 4
+  learning_rate: 0.00001
+  checkpoint_interval: 20
+  pretrained: true
+
+yolo:
+  max_epochs: 50
+  batch_size: 16
+  image_size: 1280
+
+demo:
+  # Упрощённый режим изменяет длительность/потребление памяти, но не разбиение.
+  classification:
+    max_epochs: 1
+    batch_size: 4
+    num_workers: 0
+    test_num_workers: 0
+  yolo:
+    max_epochs: 1
+    batch_size: 4
+    image_size: 320
